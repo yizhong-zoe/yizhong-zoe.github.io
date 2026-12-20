@@ -31,7 +31,7 @@ My research interests include LLM inference acceleration and KV cache management
 <sup>*</sup> denotes equal contribution.
 
 - **[ICLR'27]** **Yi Zhong**<sup>*</sup>, Jinlong Pang<sup>*</sup>, Cheng-Wei Ching, Chaeeun Kim, Rui Zhang, Chen Qian, Liting Hu. "Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse".
-- **[APSys'26]** Rui Zhang, Chaeeun Kim, Cheng-Wei Ching, **Yi Zhong**, Liting Hu. "[A Policy-Driven Runtime Layer for Agentic LLM Serving](https://arxiv.org/abs/2605.27744)".
+- **[APSys'26]** Rui Zhang, Chaeeun Kim, Cheng-Wei Ching, **Yi Zhong**, Liting Hu. "[A Policy-Driven Runtime Layer for Agentic LLM Serving](https://doi.org/10.1145/3838177.3841725)".
 - **[TMC'24]** Ruiting Zhou, Yifan Zeng, Lei Jiao, **Yi Zhong**, Liujing Song. "[Online and Predictive Coordinated Cloud-Edge Scrubbing for DDoS Mitigation](https://doi.org/10.1109/TMC.2024.3360077)".
 - **[SECON'22]** **Yi Zhong**, Lei Jiao, Ruiting Zhou, Liujing Song. "[On-Demand or On-Premises: Online Mitigation of DDoS Attacks via Cloud-Edge Coordination](https://doi.org/10.1109/SECON55815.2022.9918591)".
 - **[TCC'22]** Ruiting Zhou, Jinlong Pang, Qin Zhang, Chuan Wu, Lei Jiao, **Yi Zhong**, Zongpeng Li. "[Online Scheduling Algorithm for Heterogeneous Distributed Machine Learning Jobs](https://doi.org/10.1109/TCC.2022.3143153)".
