@@ -23,7 +23,7 @@ From 2022 to 2025, I worked at [ByteDance - Volcengine](https://www.volcengine.c
 
 I received my MEng degree from Wuhan University, supervised by [Prof. Ruiting Zhou](https://ruitingzhou.wordpress.com/), and my BEng degree in Information Management and Information Systems, also from Wuhan University.
 
-My research interests include LLM serving systems, KV cache management, and distributed LLM inference.
+My research interests include LLM inference optimization and acceleration, especially KV cache management.
 
 
 # 📝 Publications 
