@@ -40,6 +40,4 @@ My research interests include LLM inference acceleration and KV cache management
 - *2016.09 - 2020.06*, B.Eng. in Information Management and Information System, Wuhan University.
 
 # 💼 Work Experience
-- *2022.06 - 2025.06*, Software Developer, ByteDance, Shanghai, China.
-  - *Multi-agent Billing Assistant*: Developed a billing agent in a hierarchical multi-agent system using the A2A protocol, supporting intent-based task routing from a host agent. Designed structured inter-agent contracts and integrated internal APIs and an LLM service to automate end-to-end billing workflows.
-  - *Real-time Billing System*: Developed billing data pipelines using a producer–consumer architecture to batch real-time updates into MySQL. Built a real-time analytics pipeline using Flink and ClickHouse to enable low-latency queries over billions of billing records, supporting customized reporting and analytics.
+- *2022.06 - 2025.06*, Software Developer, ByteDance, Shanghai, China. Worked on large-scale real-time data processing and LLM agent applications.
