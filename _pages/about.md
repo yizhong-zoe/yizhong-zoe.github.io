@@ -23,7 +23,7 @@ From 2022 to 2025, I worked at [ByteDance - Volcengine](https://www.volcengine.c
 
 I received my MEng degree from Wuhan University, supervised by [Prof. Ruiting Zhou](https://ruitingzhou.wordpress.com/), and my BEng degree in Information Management and Information Systems, also from Wuhan University.
 
-My research interests include LLM inference acceleration and KV cache management. Feel free to contact me at yzhong76 [at] ucsc.edu.
+My research interests include LLM inference acceleration and KV cache management. Feel free to contact me at <a href="mailto:yzhong76@ucsc.edu" style="white-space: nowrap;">yzhong76 [at] ucsc.edu</a>.
 
 
 # 📝 Publications 
