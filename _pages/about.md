@@ -43,3 +43,6 @@ My research interests include LLM inference acceleration and KV cache management
 
 # 💼 Work Experience
 - *2022.06 - 2025.06*, Software Developer, ByteDance, Shanghai, China. Worked on large-scale real-time data processing systems and LLM agent applications.
+
+# 📚 Teaching
+- Teaching Assistant, CSE 134: Embedded Operating Systems (Spring 2026, Fall 2026)
