@@ -25,6 +25,8 @@ I received my MEng degree from Wuhan University, supervised by [Prof. Ruiting Zh
 
 My research interests include LLM inference acceleration and KV cache management.
 
+Feel free to contact me at [yzhong76@ucsc.edu](mailto:yzhong76@ucsc.edu).
+
 
 # 📝 Publications 
 
