@@ -37,7 +37,7 @@ My research interests include LLM serving systems, KV cache management, and dist
 # 📖 Educations
 - *2025.09 - now*, Ph.D. in Computer Science and Engineering, University of California, Santa Cruz. Advisors: Prof. Liting Hu and Prof. Chen Qian.
 - *2020.09 - 2022.06*, M.Eng. in Electronic Information Engineering, Wuhan University. Advisor: Prof. Ruiting Zhou.
-- *2016.09 - 2020.06*, B.Eng. in Information Management and Information System (Minor in Computer Science and Technology), Wuhan University.
+- *2016.09 - 2020.06*, B.Eng. in Information Management and Information System, Wuhan University.
 
 # 💼 Work Experience
 - *2022.06 - 2025.06*, Software Developer, ByteDance, Shanghai, China.

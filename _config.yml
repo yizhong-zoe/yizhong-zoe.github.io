@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yi Zhong"
-description              : "Focusing on LLM serving systems and KV cache management."
+description              : "LLM serving systems and KV cache management."
 repository               : "yizhong-zoe/yizhong-zoe.github.io"
 google_scholar_stats_use_cdn : true
 
