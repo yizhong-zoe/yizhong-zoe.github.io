@@ -42,4 +42,4 @@ My research interests include LLM inference acceleration and KV cache management
 - *2016.09 - 2020.06*, B.Eng. in Information Management and Information System, Wuhan University.
 
 # 💼 Work Experience
-- *2022.06 - 2025.06*, Software Developer, ByteDance, Shanghai, China. Worked on large-scale real-time data processing and LLM agent applications.
+- *2022.06 - 2025.06*, Software Developer, ByteDance, Shanghai, China. Worked on large-scale real-time data processing systems and LLM agent applications.
